@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/tanmayakaushal-hub/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0208-implement-trie-prefix-tree](https://github.com/tanmayakaushal-hub/DSA/tree/master/0208-implement-trie-prefix-tree) |
+| [0389-find-the-difference](https://github.com/tanmayakaushal-hub/DSA/tree/master/0389-find-the-difference) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/tanmayakaushal-hub/DSA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0645-set-mismatch](https://github.com/tanmayakaushal-hub/DSA/tree/master/0645-set-mismatch) |
 | [0767-reorganize-string](https://github.com/tanmayakaushal-hub/DSA/tree/master/0767-reorganize-string) |
@@ -92,11 +93,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/tanmayakaushal-hub/DSA/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/tanmayakaushal-hub/DSA/tree/master/0645-set-mismatch) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/tanmayakaushal-hub/DSA/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Sorting
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/tanmayakaushal-hub/DSA/tree/master/0389-find-the-difference) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/tanmayakaushal-hub/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0506-relative-ranks](https://github.com/tanmayakaushal-hub/DSA/tree/master/0506-relative-ranks) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/tanmayakaushal-hub/DSA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
@@ -119,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/tanmayakaushal-hub/DSA/tree/master/0208-implement-trie-prefix-tree) |
+| [0389-find-the-difference](https://github.com/tanmayakaushal-hub/DSA/tree/master/0389-find-the-difference) |
 | [0767-reorganize-string](https://github.com/tanmayakaushal-hub/DSA/tree/master/0767-reorganize-string) |
 | [2409-count-days-spent-together](https://github.com/tanmayakaushal-hub/DSA/tree/master/2409-count-days-spent-together) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/tanmayakaushal-hub/DSA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
