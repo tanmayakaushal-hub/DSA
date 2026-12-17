@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/tanmayakaushal-hub/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/tanmayakaushal-hub/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/tanmayakaushal-hub/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/tanmayakaushal-hub/DSA/tree/master/0836-rectangle-overlap) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/tanmayakaushal-hub/DSA/tree/master/0389-find-the-difference) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/tanmayakaushal-hub/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0645-set-mismatch](https://github.com/tanmayakaushal-hub/DSA/tree/master/0645-set-mismatch) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/tanmayakaushal-hub/DSA/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Sorting
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/tanmayakaushal-hub/DSA/tree/master/0208-implement-trie-prefix-tree) |
 | [0389-find-the-difference](https://github.com/tanmayakaushal-hub/DSA/tree/master/0389-find-the-difference) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/tanmayakaushal-hub/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0767-reorganize-string](https://github.com/tanmayakaushal-hub/DSA/tree/master/0767-reorganize-string) |
 | [2409-count-days-spent-together](https://github.com/tanmayakaushal-hub/DSA/tree/master/2409-count-days-spent-together) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/tanmayakaushal-hub/DSA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
